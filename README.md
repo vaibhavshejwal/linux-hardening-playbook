@@ -2,13 +2,13 @@
 
 ## Problem Statement
 Within hours of launching a fresh EC2 instance, automated bots from 
-public IPs were already attempting unauthorized access — trying common 
+public IPs were already attempting unauthorized access such as trying common 
 usernames like `admin` and `orangepi` against the default SSH port 22. 
-This is not a theoretical risk — it was captured in auth.log and it 
+This is not a theoretical risk, this was captured in auth.log and it 
 happens to every public server by default.
 
 A default Ubuntu server ships with no firewall, root login enabled, 
-password authentication allowed, and SSH on port 22 — the most scanned 
+password authentication allowed, and SSH on port 22 which is the most scanned 
 port on the internet. This project hardens all three attack surfaces: 
 user management, SSH configuration, and network exposure.
 
